@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Base reset minimal */
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
